@@ -1,0 +1,66 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="Ticket_Management.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Ticket Management System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body class="bg-slate-100">
+    <form runat="server">
+        <div class="flex min-h-screen">
+
+            <!-- Sidebar -->
+            <div class="w-64 bg-blue-900 text-white p-6">
+                <h1 class="text-2xl font-bold mb-8">Ticket System</h1>
+
+                <nav class="space-y-3">
+                    <a href="Default.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Dashboard
+                    </a>
+
+                    <a href="User.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Users
+                    </a>
+
+                    <a href="Movie.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Movies
+                    </a>
+
+                    <a href="Theatre.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Theatres
+                    </a>
+
+                    <a href="Show.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Shows
+                    </a>
+
+                    <a href="Ticket.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Tickets
+                    </a>
+
+                    <a href="UserTicket.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        User Ticket
+                    </a>
+
+                    <a href="TheaterCityHallMovie.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Theater City Hall Movie
+                    </a>
+
+                    <a href="MovieTheatherCityHallOccupancyPerformer.aspx" class="block px-3 py-2 rounded hover:bg-blue-700">
+                        Occupancy Performer
+                    </a>
+                </nav>
+            </div>
+
+            <!-- Main Content -->
+            <div class="flex-1 p-10">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+            </div>
+
+        </div>
+    </form>
+</body>
+</html>
